@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingeerify",
+        "uuid": 8554592,
+        "checksum": "v8wa9"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
